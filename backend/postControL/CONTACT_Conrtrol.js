@@ -34,7 +34,7 @@ const readSingle_Contact = async(req,res)=>{
 
 const update_Post_Contact = async(req,res)=>{
     const putData = await model_Contact.updateOne(
-        {id_:req.params.id},
+        {_id:req.params.id},
         {$set : req.body.id}
     )
     if (putData) {

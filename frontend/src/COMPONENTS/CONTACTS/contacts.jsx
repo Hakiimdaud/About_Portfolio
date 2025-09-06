@@ -51,7 +51,7 @@ function Contact() {
             <option value="Male">Male</option>
             <option value="Female">Female</option>
           </select>
-          <input value={message} onChange={(e) => setMessage(e.target.value)} className="w-full h-12 rounded-lg text-lg pl-3 col-span-2" type="text" placeholder="Enter Your Opinion" />
+          <textarea value={message} onChange={(e) => setMessage(e.target.value)} className="w-full h-12 rounded-lg text-lg pl-3 col-span-2" type="text" placeholder="Enter Your Opinion" />
 
           <div className="col-span-2 flex justify-center">
             <button type="button" onClick={handlePostData} className="bg-white px-12 py-3 rounded-lg text-black font-semibold hover:bg-gray-200">Confirm To Send</button>

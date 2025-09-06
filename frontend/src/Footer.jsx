@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 function Footer() {
   return (
-    <footer className="bg-blue-500 text-white py-12 px-6">
+    <div className="bg-blue-500 text-white py-12 px-6">
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
         
         {/* About Section */}
@@ -16,7 +16,7 @@ function Footer() {
         </div>
 
         {/* Pages Section */}
-        <div>
+        <div className="ml-20">
           <h2 className="text-2xl font-bold mb-4">Pages</h2>
           <div className="flex flex-col space-y-1">
             <Link to="/" className="text-white hover:text-blue-400 font-bold">Home</Link>
@@ -37,10 +37,10 @@ function Footer() {
       </div>
 
       {/* Bottom Section */}
-      <div className="text-center text-sm text-gray-200 mt-10">
-        © {new Date().getFullYear()} AbdiHakiim Daud. All rights reserved.
+      <div className="text-center text-sm text-white mt-10">
+         AbdiHakiim Daud. All rights reserved.
       </div>
-    </footer>
+    </div>
   );
 }
 

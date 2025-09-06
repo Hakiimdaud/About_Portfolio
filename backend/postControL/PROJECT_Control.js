@@ -33,7 +33,7 @@ const readSingle_Project = async(req,res)=>{
 
 const update_Post_Project = async(req,res)=>{
     const putData = await modeL_Project.updateOne(
-        {id_:req.params.id},
+        {_id:req.params.id},
         {
             $set:{
                 picture: req.file ? req.file.filename : undefined,
